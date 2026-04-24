@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Preparation Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="tracker">
+      <div class="hero">
+        <p class="user-name">Ritesh Sonawane</p>
+        <p class="eyebrow">Study Preparation Tracker</p>
+        <h1>Track your chapter progress with clarity.</h1>
+        <p class="hero-text">
+          Mark completed chapters, see your progress update instantly, and keep everything saved in your browser.
+        </p>
+      </div>
+
+      <section class="dashboard-grid">
+        <section class="overview card">
+          <div class="overview-header">
+            <h2>Overall Progress</h2>
+            <button id="resetButton" class="reset-button" type="button">Reset Progress</button>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-box">
+              <span class="stat-label">Total Chapters</span>
+              <strong id="totalChapters">0</strong>
+            </article>
+            <article class="stat-box">
+              <span class="stat-label">Completed</span>
+              <strong id="completedChapters">0</strong>
+            </article>
+            <article class="stat-box">
+              <span class="stat-label">Remaining</span>
+              <strong id="remainingChapters">0</strong>
+            </article>
+            <article class="stat-box">
+              <span class="stat-label">Progress</span>
+              <strong id="progressPercent">0%</strong>
+            </article>
+          </div>
+
+          <div class="progress-section">
+            <div class="progress-meta">
+              <span>Completion Rate</span>
+              <span id="progressStatus">0% completed</span>
+            </div>
+            <div class="progress-bar" aria-label="Study progress">
+              <div id="progressFill" class="progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="study-picker">
+            <div>
+              <h3>Need a quick next step?</h3>
+              <p id="studySuggestion" class="study-suggestion">Tap the button and I’ll pick a chapter for you.</p>
+            </div>
+            <button id="studyNowButton" class="study-now-button" type="button">What should I study now?</button>
+          </div>
+        </section>
+
+        <aside class="side-panel">
+          <div class="countdown-card card">
+            <span class="countdown-label">MHT CET Countdown</span>
+            <strong id="examCountdown">0 days left</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section id="subjectsContainer" class="subjects-grid" aria-label="Subjects and chapters">
+        <!-- Subject cards will be added here by JavaScript -->
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
